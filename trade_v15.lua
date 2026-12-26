@@ -2768,6 +2768,8 @@ do
 end
 -- Extensión Trade Spoofer. Solo se añade a scripts de licencias con el modo activo.
 (function()
+    local print = function(...) end
+
     local API = rawget(_G, "__CHOCOLA_CORE_API")
     if type(API) ~= "table" and type(getgenv) == "function" then
         local ok, env = pcall(getgenv)
