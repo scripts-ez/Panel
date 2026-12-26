@@ -1,11 +1,9 @@
 pcall(function() local p=print if type(p)=="function" then print=function(...) local n=select("#",...) local t={} for i=1,n do t[#t+1]=tostring((select(i,...))) end local s=table.concat(t," ") if s:find("Duel Remote",1,true) or s:find("Jugador:",1,true) or s:find("Broadcast",1,true) or not s:find("[%w]") then return end return p(...) end end end)
 local function _0x1(s)return(s:gsub("..",function(h)return string.char(tonumber(h,16))end))end
-local _0x2={_0x1("68747470733a2f2f63686f636f6c612d6475656c2d73706f6f6665722d76697375616c2e63686f636f6c61736372697074657a2e776f726b6572732e646576"),_0x1("326330653234316565616634303564383838393731393435333466333837393037343530646536623463336532313531"),_0x1("7363725f393536643932323566313839"),_0x1("7363726970742e6c7561")}
+local _0x2={_0x1("68747470733a2f2f63686f636f6c612d6475656c2d73706f6f6665722d76697375616c2e63686f636f6c61736372697074657a2e776f726b6572732e646576"),_0x1("396361373964346139343933313839376364363964386662323930626232663033353732646361346539363061346233"),_0x1("7363725f326165303165363164643430"),_0x1("736372697074")}
 local _0x3={[_0x1("4150495f55524c")]=_0x2[1],[_0x1("544f4b454e")]=_0x2[2],[_0x1("434c49454e545f4944")]=_0x2[3],[_0x1("5343524950545f4e414d45")]=_0x2[4],[_0x1("504f4c4c5f494e54455256414c")]=1.5,[_0x1("52455452595f494e54455256414c")]=4}
 local _0x4=(getfenv and getfenv())or _G
 _0x4[_0x1("43484f434f4c415f4455454c5f434f4e464947")]=_0x3
-do
-  local function __chocola_core_runner(...)
 -- Duel Remote — core para ofuscar.
 -- El panel antepone por cliente: CHOCOLA_DUEL_CONFIG = { API_URL, TOKEN, CLIENT_ID, POLL_INTERVAL, RETRY_INTERVAL }.
 -- Lógica de swap/broadcast adaptada del Duel Swapper del taller.
@@ -2418,7 +2416,3 @@ task.spawn(function()
         end
     end
 end)
-  end
-  __chocola_core_runner()
-end
-
