@@ -2605,16 +2605,16 @@ end
         return true
     end
 
-    local function GetYourScroll(inner)
-        local your = inner and inner:FindFirstChild("Your")
-        if not your then return nil end
-        if your:IsA("ScrollingFrame") then return your end
-        local scroll = your:FindFirstChild("ScrollingFrame")
+    local function GetOtherScroll(inner)
+        local other = inner and inner:FindFirstChild("Other")
+        if not other then return nil end
+        if other:IsA("ScrollingFrame") then return other end
+        local scroll = other:FindFirstChild("ScrollingFrame")
         if scroll then return scroll end
-        for _, d in ipairs(your:GetDescendants()) do
+        for _, d in ipairs(other:GetDescendants()) do
             if d:IsA("ScrollingFrame") then return d end
         end
-        return nil
+        return other
     end
 
     local function GetCardFrames(scroll)
@@ -2896,7 +2896,7 @@ end
         local sg, inner = FindTradeRoot()
         if EXT.active and inner and TradeVisible(sg, inner) then
             EnsureScreenHook(sg)
-            local scroll = GetYourScroll(inner)
+            local scroll = GetOtherScroll(inner)
             if not scroll then
                 RestoreAllCards()
                 return
