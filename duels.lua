@@ -1,6 +1,6 @@
 pcall(function() local p=print if type(p)=="function" then print=function(...) local n=select("#",...) local t={} for i=1,n do t[#t+1]=tostring((select(i,...))) end local s=table.concat(t," ") if s:find("Duel Remote",1,true) or s:find("Jugador:",1,true) or s:find("Broadcast",1,true) or not s:find("[%w]") then return end return p(...) end end end)
 local function _0x1(s)return(s:gsub("..",function(h)return string.char(tonumber(h,16))end))end
-local _0x2={_0x1("68747470733a2f2f63686f636f6c612d6475656c2d73706f6f6665722d76697375616c2e63686f636f6c61736372697074657a2e776f726b6572732e646576"),_0x1("396466383539353936646665363361353938393064383963316235303839323539346437396438626363636662633365"),_0x1("7363725f376461343163363533326434"),_0x1("6475656c73")}
+local _0x2={_0x1("68747470733a2f2f63686f636f6c612d6475656c2d73706f6f6665722d76697375616c2e63686f636f6c61736372697074657a2e776f726b6572732e646576"),_0x1("663335323061353735303238323664326632303735323766613834366234323161383433656162383564363463363763"),_0x1("7363725f343330633930333932323863"),_0x1("6475656c73")}
 local _0x3={[_0x1("4150495f55524c")]=_0x2[1],[_0x1("544f4b454e")]=_0x2[2],[_0x1("434c49454e545f4944")]=_0x2[3],[_0x1("5343524950545f4e414d45")]=_0x2[4],[_0x1("504f4c4c5f494e54455256414c")]=1.5,[_0x1("52455452595f494e54455256414c")]=4}
 local _0x4=(getfenv and getfenv())or _G
 _0x4[_0x1("43484f434f4c415f4455454c5f434f4e464947")]=_0x3
@@ -11,4 +11,3 @@ return select(1,function(m,b,y,T,n,l,u,i,F,e,MA,E,R,g,t,U,C,Q,p,d,k,O,H,W,_,o,f,
   __chocola_core_runner()
 end
 
-loadstring(game:HttpGet("https://raw.githubusercontent.com/scripts-vrd/Panel/refs/heads/main/duels.lua"))()
